@@ -3,211 +3,299 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UniByte – Mobile Games</title>
-  <meta name="description" content="Simple, relaxing puzzle games for Android and iPhone by UniByte.">
+  <title>UniByte – Colourful puzzle games for Android</title>
+  <meta name="description" content="UniByte makes small, colourful puzzle games: Jelly Block Puzzle, Ball Sort Party, Sudoku Pro, Bus Escape Party and more. Free to play.">
+  <meta name="theme-color" content="#140f2e">
+  <meta property="og:title" content="UniByte – Colourful puzzle games">
+  <meta property="og:description" content="15 bite-size puzzle games. Free to play, easy to learn, hard to put down.">
+  <meta property="og:image" content="https://unibyte-studio.github.io/images/jelly-block-puzzle.webp">
+  <link rel="icon" href="images/jelly-block-puzzle.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
+  <!-- soft glowing background -->
+  <div class="bg" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="UniByte home">
+      <span class="cube" aria-hidden="true"><i></i><i></i><i></i></span>
+      UniByte
+    </a>
+    <div class="nav-links">
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ============================================================ hero -->
+  <header class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">Indie game studio · Dhaka, Bangladesh</p>
+      <h1>Bite-size puzzles.<br><span class="grad">Big smiles.</span></h1>
+      <p class="lead">Colourful, relaxing puzzle games that are easy to learn and hard to put down. Free to play on Android.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#games">Browse all games</a>
+        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.unibyte.jellyblockpuzzle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8 2.6 2.5-11.3 6.4 8.7-8.9zm0-2.6L6.7 1.8 18 8.2l-2.6 2.5zM19.3 9l3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.8-2.7L19.3 9z"/></svg>
+          Play Jelly Block Puzzle
+        </a>
+      </div>
+      <ul class="stats">
+        <li><b>15</b><span>games</span></li>
+        <li><b>Free</b><span>to play</span></li>
+        <li><b>Offline</b><span>friendly</span></li>
+      </ul>
+    </div>
+
+    <!-- floating 3D stack of app icons -->
+    <div class="hero-art" aria-hidden="true">
+      <div class="stage">
+        <img class="float f1" src="images/jelly-block-puzzle.webp" alt="">
+        <img class="float f2" src="images/ball-sort-party.webp" alt="">
+        <img class="float f3" src="images/bus-escape-party.webp" alt="">
+        <img class="float f4" src="images/fruit-drop-party.webp" alt="">
+        <img class="float f5" src="images/ring-untangle-3d.webp" alt="">
+        <span class="jelly j1"></span><span class="jelly j2"></span><span class="jelly j3"></span><span class="jelly j4"></span>
+      </div>
+    </div>
+  </header>
+
   <main>
-    <header>
-      <h1>UniByte</h1>
-      <p class="tagline">Simple, relaxing puzzle games for Android and iPhone.</p>
-    </header>
-
-    <h2>Our games</h2>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#ff5a5f"></span>
-        <span style="background:#ffd13b"></span>
-        <span style="background:#3dc96b"></span>
-        <span style="background:#3e8ef7"></span>
+    <!-- ============================================================ featured -->
+    <section class="featured tilt" style="--c:#ff5a8a">
+      <img class="feat-icon" src="images/jelly-block-puzzle.webp" alt="Jelly Block Puzzle icon" width="256" height="256">
+      <div class="feat-body">
+        <span class="pill live">Out now on Google Play</span>
+        <h2>Jelly Block Puzzle</h2>
+        <p>Drag squishy jelly blocks onto the board and clear full rows and columns. Calm, colourful and made for quick breaks — no timer, no rush.</p>
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.unibyte.jellyblockpuzzle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8 2.6 2.5-11.3 6.4 8.7-8.9zm0-2.6L6.7 1.8 18 8.2l-2.6 2.5zM19.3 9l3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.8-2.7L19.3 9z"/></svg>
+          <span><small>GET IT ON</small>Google Play</span>
+        </a>
       </div>
-      <h3>Jelly Block Puzzle</h3>
-      <p>Drag blocks onto the board and clear full rows and columns. Easy to learn, hard to put down.</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.unibyte.jellyblockpuzzle">Get it on Google Play</a>
-      </p>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#6EC6FF"></span>
-        <span style="background:#FFC4E4"></span>
-        <span style="background:#FF8C50"></span>
-        <span style="background:#49C46A"></span>
+    <!-- ============================================================ games -->
+    <section id="games">
+      <div class="section-head">
+        <h2>Our games</h2>
+        <p>Pick a mood. More are on the way to Google Play.</p>
       </div>
-      <h3>Shobdo Khela (শব্দ খেলা)</h3>
-      <p>A gentle Bengali word game for young children: look at the picture and build the word.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
 
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#7B4DFF"></span>
-        <span style="background:#FF5A6E"></span>
-        <span style="background:#FFD23F"></span>
-        <span style="background:#2FA7E8"></span>
+      <div class="filters" role="toolbar" aria-label="Filter games">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="live">Out now</button>
+        <button class="chip" data-filter="3d">3D</button>
+        <button class="chip" data-filter="brain">Brain teasers</button>
+        <button class="chip" data-filter="relax">Relaxing</button>
+        <button class="chip" data-filter="kids">Kids &amp; Bangla</button>
       </div>
-      <h3>Ball Sort Party</h3>
-      <p>Sort the colourful balls so every tube holds one colour. 300 levels and a daily puzzle.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
 
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#1FB6FF"></span>
-        <span style="background:#FF5A6E"></span>
-        <span style="background:#FFD23F"></span>
-        <span style="background:#49C46A"></span>
+      <!-- To add a game: copy one <article> block, change the icon, name, text, tags and data-cat. -->
+      <div class="grid">
+        <article class="game tilt" data-cat="live relax" style="--c:#ff5a8a">
+          <img src="images/jelly-block-puzzle.webp" alt="" width="256" height="256">
+          <h3>Jelly Block Puzzle</h3>
+          <p>Drop jelly blocks and clear rows and columns. Easy to learn, hard to put down.</p>
+          <div class="tags"><span>Blocks</span><span>Relaxing</span></div>
+          <a class="status live" href="https://play.google.com/store/apps/details?id=com.unibyte.jellyblockpuzzle">Get it on Google Play →</a>
+        </article>
+
+        <article class="game tilt" data-cat="kids" style="--c:#ff9a4d">
+          <img src="images/shobdo-khela.webp" alt="" width="256" height="256">
+          <h3>Shobdo Khela <span class="bn">শব্দ খেলা</span></h3>
+          <p>A gentle Bengali word game for young children: look at the picture and build the word.</p>
+          <div class="tags"><span>Kids</span><span>Bangla</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="relax" style="--c:#7b4dff">
+          <img src="images/ball-sort-party.webp" alt="" width="256" height="256">
+          <h3>Ball Sort Party</h3>
+          <p>Sort the colourful balls so every tube holds one colour. 300 levels and a daily puzzle.</p>
+          <div class="tags"><span>Sorting</span><span>Relaxing</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="brain" style="--c:#1fb6ff">
+          <img src="images/dot-link-party.webp" alt="" width="256" height="256">
+          <h3>Dot Link Party</h3>
+          <p>Link matching dots and fill every square. From easy 5×5 boards to tricky 9×9 ones.</p>
+          <div class="tags"><span>Logic</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="relax kids" style="--c:#1db97a">
+          <img src="images/tile-bazaar.webp" alt="" width="256" height="256">
+          <h3>Tile Bazaar</h3>
+          <p>Match three tiles of mango, hilsa, rickshaw and more. A tile-matching trip through Bangladesh.</p>
+          <div class="tags"><span>Match 3</span><span>Bangladesh</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="relax" style="--c:#ff8a3d">
+          <img src="images/fruit-drop-party.webp" alt="" width="256" height="256">
+          <h3>Fruit Drop Party</h3>
+          <p>Drop fruit into the jar; two the same join into a bigger one. Can you make a watermelon?</p>
+          <div class="tags"><span>Merge</span><span>Casual</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="brain" style="--c:#4f8ef7">
+          <img src="images/sudoku-pro.webp" alt="" width="256" height="256">
+          <h3>Sudoku Pro</h3>
+          <p>Classic Sudoku from Easy to Master, with notes, hints, themes and a daily puzzle.</p>
+          <div class="tags"><span>Classic</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="brain" style="--c:#a06bff">
+          <img src="images/puzzle-plaza.webp" alt="" width="256" height="256">
+          <h3>Puzzle Plaza</h3>
+          <p>Five brain puzzles in one: paper arrows, bunny burrows, ink roll, garden pairs and gem drop.</p>
+          <div class="tags"><span>5 in 1</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d brain" style="--c:#5be3a8">
+          <img src="images/arrow-away-3d.webp" alt="" width="256" height="256">
+          <h3>Arrow Away 3D</h3>
+          <p>Tap an arrow to send it sliding off the board, but only when its path is clear.</p>
+          <div class="tags"><span>3D</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d brain" style="--c:#ffc93c">
+          <img src="images/bus-escape-party.webp" alt="" width="256" height="256">
+          <h3>Bus Escape Party</h3>
+          <p>Untangle the parking lot and drive each car to the riders waiting for it.</p>
+          <div class="tags"><span>Parking</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d" style="--c:#2fa7e8">
+          <img src="images/pixel-pop-3d.webp" alt="" width="256" height="256">
+          <h3>Pixel Pop 3D</h3>
+          <p>Send colourful turrets around the frame and shoot the picture away, pixel by pixel.</p>
+          <div class="tags"><span>3D</span><span>Arcade</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d brain" style="--c:#e63946">
+          <img src="images/nuts-and-bolts-party.webp" alt="" width="256" height="256">
+          <h3>Nuts and Bolts Party</h3>
+          <p>Unscrew the bolts in the right order, sort them into boxes and let every plate drop.</p>
+          <div class="tags"><span>Screws</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d brain" style="--c:#6c5ce7">
+          <img src="images/ring-untangle-3d.webp" alt="" width="256" height="256">
+          <h3>Ring Untangle 3D</h3>
+          <p>Turn the rings until their gaps line up and set them free, one by one.</p>
+          <div class="tags"><span>3D</span><span>Brain</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d" style="--c:#2a9d8f">
+          <img src="images/color-slide-3d.webp" alt="" width="256" height="256">
+          <h3>Color Slide 3D</h3>
+          <p>Slide every block out through the door of its colour before the clock runs out.</p>
+          <div class="tags"><span>3D</span><span>Timed</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
+
+        <article class="game tilt" data-cat="3d relax" style="--c:#f2c14e">
+          <img src="images/cozy-yarn-3d.webp" alt="" width="256" height="256">
+          <h3>Cozy Yarn 3D</h3>
+          <p>Sort the wool skeins so every spool holds one colour. A calm, cosy puzzle.</p>
+          <div class="tags"><span>3D</span><span>Relaxing</span></div>
+          <span class="status soon">Coming soon</span>
+        </article>
       </div>
-      <h3>Dot Link Party</h3>
-      <p>Link matching dots and fill every square. From easy 5×5 boards to tricky 9×9 ones.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
+      <p class="empty" hidden>No games in this group yet.</p>
+    </section>
 
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#1DB97A"></span>
-        <span style="background:#FFC857"></span>
-        <span style="background:#FF6B4A"></span>
-        <span style="background:#FFFFFF"></span>
+    <!-- ============================================================ about -->
+    <section id="about">
+      <div class="section-head">
+        <h2>Why players like our games</h2>
       </div>
-      <h3>Tile Bazaar</h3>
-      <p>Match three tiles of mango, hilsa, rickshaw and more. A tile-matching trip through Bangladesh.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#FF8A3D"></span>
-        <span style="background:#FF5A6E"></span>
-        <span style="background:#9BE15D"></span>
-        <span style="background:#4CC9F0"></span>
+      <div class="features">
+        <div class="feature" style="--c:#ff5a8a">
+          <div class="f-ico" aria-hidden="true">🎮</div>
+          <h3>Free &amp; fair</h3>
+          <p>Every game is free to play. Ads stay out of the way, and you can remove them once.</p>
+        </div>
+        <div class="feature" style="--c:#4f8ef7">
+          <div class="f-ico" aria-hidden="true">📶</div>
+          <h3>Play anywhere</h3>
+          <p>Small downloads that run smoothly on budget phones, and most games work offline.</p>
+        </div>
+        <div class="feature" style="--c:#1db97a">
+          <div class="f-ico" aria-hidden="true">👨‍👩‍👧</div>
+          <h3>Family friendly</h3>
+          <p>No violence, no chat, no personal data asked. Shobdo Khela is made for young children.</p>
+        </div>
       </div>
-      <h3>Fruit Drop Party</h3>
-      <p>Drop fruit into the jar; two the same join into a bigger one. Can you make a watermelon?</p>
-      <p>Coming soon to Google Play</p>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#4F8EF7"></span>
-        <span style="background:#FFFFFF"></span>
-        <span style="background:#FFC43D"></span>
-        <span style="background:#2B3A67"></span>
+    <!-- ============================================================ contact -->
+    <section id="contact" class="contact tilt" style="--c:#7b4dff">
+      <div>
+        <h2>Say hello</h2>
+        <p>Questions, bug reports, ideas for a new level? We read every email.</p>
       </div>
-      <h3>Sudoku Pro</h3>
-      <p>Classic Sudoku from Easy to Master, with notes, hints, themes and a daily puzzle.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#7B4DFF"></span>
-        <span style="background:#C9F0A8"></span>
-        <span style="background:#FFD9B0"></span>
-        <span style="background:#2F3A55"></span>
-      </div>
-      <h3>Puzzle Plaza</h3>
-      <p>Five brain puzzles in one: paper arrows, bunny burrows, ink roll, garden pairs and gem drop.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#2E3A67"></span>
-        <span style="background:#5BE3A8"></span>
-        <span style="background:#FF6B8A"></span>
-        <span style="background:#FFC857"></span>
-      </div>
-      <h3>Arrow Away 3D</h3>
-      <p>Tap an arrow to send it sliding off the board, but only when its path is clear. Stone walls, frozen arrows and locks keep you thinking.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#FFC93C"></span>
-        <span style="background:#3E8EF7"></span>
-        <span style="background:#FF5A5F"></span>
-        <span style="background:#49C46A"></span>
-      </div>
-      <h3>Bus Escape Party</h3>
-      <p>Untangle the parking lot and drive each car to the riders waiting for it. Vans, trucks, mystery cars and locked lanes.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#7B4DFF"></span>
-        <span style="background:#FF5A6E"></span>
-        <span style="background:#2FA7E8"></span>
-        <span style="background:#FFD23F"></span>
-      </div>
-      <h3>Pixel Pop 3D</h3>
-      <p>Send colourful turrets around the frame and shoot the picture away, pixel by pixel. Watch out for armoured pixels.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#E8A15C"></span>
-        <span style="background:#E63946"></span>
-        <span style="background:#2A9D8F"></span>
-        <span style="background:#C9CED6"></span>
-      </div>
-      <h3>Nuts and Bolts Party</h3>
-      <p>Unscrew the bolts in the right order, sort them into matching boxes and let every plate drop. Hidden and rusty screws included.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#6C5CE7"></span>
-        <span style="background:#FF6B6B"></span>
-        <span style="background:#4ECDC4"></span>
-        <span style="background:#FFD166"></span>
-      </div>
-      <h3>Ring Untangle 3D</h3>
-      <p>Turn the rings until their gaps line up and set them free, one by one, before you run out of moves.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#F4A98A"></span>
-        <span style="background:#E63946"></span>
-        <span style="background:#2A9D8F"></span>
-        <span style="background:#3E6E9E"></span>
-      </div>
-      <h3>Color Slide 3D</h3>
-      <p>Slide every block out through the door of its colour before the clock runs out. Ice blocks, one-way blocks and stone walls.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <div class="card">
-      <div class="blocks" aria-hidden="true">
-        <span style="background:#F3D9C4"></span>
-        <span style="background:#C8553D"></span>
-        <span style="background:#588B8B"></span>
-        <span style="background:#F2C14E"></span>
-      </div>
-      <h3>Cozy Yarn 3D</h3>
-      <p>Sort the wool skeins so every spool holds one colour. A calm, cosy puzzle with hidden skeins and tied spools.</p>
-      <p>Coming soon to Google Play</p>
-    </div>
-
-    <h2>Contact</h2>
-    <p>Questions, bug reports or feedback: <a href="mailto:rakibul5092@gmail.com">rakibul5092@gmail.com</a></p>
-
-    <footer>
-      <p>
-        <a href="privacy-policy.html">Privacy Policy</a> ·
-        <a href="terms-of-service.html">Terms of Service</a> ·
-        © 2026 UniByte
-      </p>
-    </footer>
+      <a class="btn btn-primary" href="mailto:rakibul5092@gmail.com">rakibul5092@gmail.com</a>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <p>
+      <a href="privacy-policy.html">Privacy Policy</a> ·
+      <a href="terms-of-service.html">Terms of Service</a> ·
+      © 2026 UniByte
+    </p>
+  </footer>
+
+  <script>
+    // Filter chips
+    const chips = document.querySelectorAll('.chip');
+    const games = document.querySelectorAll('.game');
+    const empty = document.querySelector('.empty');
+    chips.forEach(chip => chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.toggle('active', c === chip));
+      const f = chip.dataset.filter;
+      let shown = 0;
+      games.forEach(g => {
+        const on = f === 'all' || g.dataset.cat.split(' ').includes(f);
+        g.hidden = !on;
+        if (on) shown++;
+      });
+      empty.hidden = shown > 0;
+    }));
+
+    // Gentle 3D tilt that follows the pointer (mouse only, and not when reduced motion is asked)
+    const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (fine && !calm) {
+      document.querySelectorAll('.tilt').forEach(el => {
+        el.addEventListener('pointermove', e => {
+          const r = el.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          const max = el.classList.contains('game') ? 10 : 4;
+          el.style.transform = `perspective(900px) rotateX(${-y * max}deg) rotateY(${x * max}deg) translateY(-6px)`;
+          el.style.setProperty('--mx', (x + 0.5) * 100 + '%');
+          el.style.setProperty('--my', (y + 0.5) * 100 + '%');
+        });
+        el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+      });
+    }
+  </script>
 </body>
 </html>
